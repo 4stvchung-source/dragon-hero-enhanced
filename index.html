@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Grow Bearded Dragons - Enhanced Hero Section</title>
+    <meta name="description" content="Learn how to breed and sell bearded dragons for profit. Complete guide for entrepreneurs and pet lovers.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f8f9fa;
+        }
+        
+        /* ENHANCED HERO SECTION - Professional Techniques */
+        .hero {
+            position: relative;
+            background: linear-gradient(135deg, #ff6b35 0%, #f7931e 50%, #ff6b35 100%);
+            background-size: 200% 200%;
+            animation: gradientShift 10s ease infinite;
+            color: white;
+            padding: 120px 20px 100px;
+            text-align: center;
+            overflow: hidden;
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        /* Animated gradient background */
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        /* Overlay for better text readability */
+        .hero:before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at center, transparent 0%, rgba(0,0,0,0.3) 100%);
+            z-index: 1;
+        }
+        
+        /* Floating particles effect */
+        .hero:after {
+            content: "🐉";
+            position: absolute;
+            font-size: 10rem;
+            opacity: 0.1;
+            animation: float 20s ease-in-out infinite;
+            z-index: 1;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translate(-100px, 0) rotate(0deg); }
+            25% { transform: translate(100px, -50px) rotate(10deg); }
+            50% { transform: translate(200px, 0) rotate(-10deg); }
+            75% { transform: translate(100px, 50px) rotate(5deg); }
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        /* Badge above headline - builds credibility */
+        .hero-badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.3);
+            backdrop-filter: blur(10px);
+            padding: 10px 25px;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 25px;
+            border: 2px solid rgba(255,255,255,0.4);
+            animation: fadeInDown 0.8s ease-out;
+        }
+        
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .dragon-emoji {
+            font-size: 6rem;
+            margin-bottom: 20px;
+            animation: bounce 2s ease-in-out infinite;
+            display: inline-block;
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-30px); }
+        }
+        
+        /* Main headline with enhanced typography */
+        .hero h1 {
+            font-size: 4.5rem;
+            margin-bottom: 25px;
+            line-height: 1.1;
+            text-shadow: 3px 3px 10px rgba(0,0,0,0.3);
+            font-weight: 800;
+            animation: fadeInUp 1s ease-out 0.2s both;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .hero h1 .highlight {
+            color: #fff200;
+            display: block;
+            font-size: 5rem;
+            text-shadow: 2px 2px 0 rgba(0,0,0,0.2), 
+                         4px 4px 10px rgba(0,0,0,0.3);
+        }
+        
+        /* Subheadline */
+        .hero .subtitle {
+            font-size: 1.8rem;
+            margin-bottom: 35px;
+            opacity: 0.95;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.5;
+            animation: fadeInUp 1s ease-out 0.4s both;
+        }
+        
+        /* Price container with enhanced styling */
+        .hero-price-container {
+            background: rgba(0,0,0,0.3);
+            backdrop-filter: blur(15px);
+            display: inline-block;
+            padding: 40px 60px;
+            border-radius: 20px;
+            margin: 30px 0;
+            border: 3px solid rgba(255,255,255,0.3);
+            animation: fadeInUp 1s ease-out 0.6s both, pulse 3s ease-in-out 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        .hero-price {
+            font-size: 5rem;
+            font-weight: 900;
+            line-height: 1;
+            margin-bottom: 10px;
+            text-shadow: 3px 3px 0 rgba(0,0,0,0.3);
+        }
+        
+        .hero-price-label {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        .old-price {
+            text-decoration: line-through;
+            opacity: 0.6;
+            font-size: 2rem;
+            display: block;
+            margin-top: 10px;
+        }
+        
+        /* Social proof in hero - builds trust immediately */
+        .hero-social-proof {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+            margin: 40px 0;
+            animation: fadeInUp 1s ease-out 0.8s both;
+        }
+        
+        .social-proof-item {
+            text-align: center;
+        }
+        
+        .social-proof-number {
+            font-size: 3rem;
+            font-weight: bold;
+            display: block;
+            line-height: 1;
+        }
+        
+        .social-proof-label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        /* CTA Button - Enhanced with multiple states */
+        .hero-cta {
+            margin-top: 40px;
+            animation: fadeInUp 1s ease-out 1s both;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: #fff200;
+            color: #ff6b35;
+            padding: 25px 70px;
+            font-size: 1.8rem;
+            font-weight: 900;
+            text-decoration: none;
+            border-radius: 60px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.4), 
+                        0 0 0 0 rgba(255,242,0,0.7);
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border: 4px solid #fff;
+            animation: buttonGlow 2s ease-in-out infinite;
+        }
+        
+        @keyframes buttonGlow {
+            0%, 100% {
+                box-shadow: 0 15px 40px rgba(0,0,0,0.4), 
+                           0 0 0 0 rgba(255,242,0,0.7);
+            }
+            50% {
+                box-shadow: 0 15px 40px rgba(0,0,0,0.4), 
+                           0 0 20px 10px rgba(255,242,0,0.4);
+            }
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5),
+                        0 0 30px 10px rgba(255,242,0,0.5);
+        }
+        
+        .cta-button:active {
+            transform: translateY(-2px);
+        }
+        
+        /* Guarantee badges below CTA */
+        .hero-guarantees {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+        
+        .guarantee-badge {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1rem;
+            opacity: 0.95;
+        }
+        
+        .guarantee-badge .icon {
+            font-size: 1.5rem;
+        }
+        
+        /* Countdown Timer - Creates urgency */
+        .countdown-timer {
+            background: rgba(255,0,0,0.8);
+            backdrop-filter: blur(10px);
+            padding: 15px 30px;
+            border-radius: 10px;
+            margin-top: 30px;
+            display: inline-block;
+            font-weight: bold;
+            animation: urgent-pulse 1.5s ease-in-out infinite;
+        }
+        
+        @keyframes urgent-pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        .countdown-timer .label {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+        }
+        
+        .countdown-timer .time {
+            font-size: 1.8rem;
+            font-family: 'Courier New', monospace;
+        }
+        
+        /* Scroll indicator */
+        .scroll-indicator {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            animation: bounce-vertical 2s ease-in-out infinite;
+            z-index: 2;
+            cursor: pointer;
+        }
+        
+        @keyframes bounce-vertical {
+            0%, 100% { transform: translate(-50%, 0); }
+            50% { transform: translate(-50%, 15px); }
+        }
+        
+        .scroll-indicator .arrow {
+            font-size: 2rem;
+            opacity: 0.8;
+        }
+        
+        /* Rest of the page styling */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .section {
+            background: white;
+            margin: 40px 0;
+            padding: 60px 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            color: #ff6b35;
+            text-align: center;
+        }
+        
+        @media (max-width: 768px) {
+            .hero {
+                min-height: auto;
+                padding: 80px 20px 60px;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero h1 .highlight {
+                font-size: 3rem;
+            }
+            
+            .hero .subtitle {
+                font-size: 1.2rem;
+            }
+            
+            .hero-price {
+                font-size: 3rem;
+            }
+            
+            .hero-social-proof {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .cta-button {
+                font-size: 1.3rem;
+                padding: 20px 40px;
+            }
+            
+            .dragon-emoji {
+                font-size: 4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- ENHANCED HERO SECTION -->
+    <div class="hero">
+        <div class="hero-content">
+            
+            <!-- Trust badge -->
+            <div class="hero-badge">
+                ⭐ #1 Bearded Dragon Breeding Guide
+            </div>
+            
+            <!-- Dragon emoji with animation -->
+            <div class="dragon-emoji">🐉</div>
+            
+            <!-- Powerful headline -->
+            <h1>
+                Turn Your Love for Dragons Into
+                <span class="highlight">$3,000+/Month</span>
+            </h1>
+            
+            <!-- Clear value proposition -->
+            <p class="subtitle">
+                The Complete Step-by-Step System to Breed, Raise, and Sell Bearded Dragons for Maximum Profit
+            </p>
+            
+            <!-- Social proof numbers - builds instant credibility -->
+            <div class="hero-social-proof">
+                <div class="social-proof-item">
+                    <span class="social-proof-number">2,847+</span>
+                    <span class="social-proof-label">Success Stories</span>
+                </div>
+                <div class="social-proof-item">
+                    <span class="social-proof-number">$100+</span>
+                    <span class="social-proof-label">Per Dragon</span>
+                </div>
+                <div class="social-proof-item">
+                    <span class="social-proof-number">4.9★</span>
+                    <span class="social-proof-label">Rating</span>
+                </div>
+            </div>
+            
+            <!-- Price with urgency -->
+            <div class="hero-price-container">
+                <div class="hero-price">$27</div>
+                <div class="hero-price-label">One-Time Payment</div>
+                <div class="old-price">Was $97</div>
+            </div>
+            
+            <!-- Countdown creates urgency -->
+            <div class="countdown-timer">
+                <div class="label">⚡ Special Price Ends In:</div>
+                <div class="time" id="countdown">23:47:15</div>
+            </div>
+            
+            <!-- Strong Call to Action -->
+            <div class="hero-cta">
+                <a href="#buy" class="cta-button">Get Instant Access Now</a>
+            </div>
+            
+            <!-- Trust indicators below button -->
+            <div class="hero-guarantees">
+                <div class="guarantee-badge">
+                    <span class="icon">✓</span>
+                    <span>Instant Download</span>
+                </div>
+                <div class="guarantee-badge">
+                    <span class="icon">🔒</span>
+                    <span>Secure Payment</span>
+                </div>
+                <div class="guarantee-badge">
+                    <span class="icon">💯</span>
+                    <span>30-Day Guarantee</span>
+                </div>
+            </div>
+            
+        </div>
+        
+        <!-- Scroll indicator -->
+        <div class="scroll-indicator">
+            <div class="arrow">↓</div>
+        </div>
+    </div>
+
+    <!-- Rest of content -->
+    <div class="container">
+        <div class="section">
+            <h2>🎯 What You'll Learn Inside</h2>
+            <p style="text-align: center; font-size: 1.2rem; color: #666;">
+                Everything you need to start breeding bearded dragons for profit - even if you've never owned a reptile before!
+            </p>
+        </div>
+    </div>
+
+    <script>
+        // Countdown timer functionality
+        function updateCountdown() {
+            const countdownElement = document.getElementById('countdown');
+            let [hours, minutes, seconds] = countdownElement.textContent.split(':').map(Number);
+            
+            seconds--;
+            if (seconds < 0) {
+                seconds = 59;
+                minutes--;
+                if (minutes < 0) {
+                    minutes = 59;
+                    hours--;
+                    if (hours < 0) {
+                        hours = 23;
+                    }
+                }
+            }
+            
+            countdownElement.textContent = 
+                `${String(hours).padStart(2, '0')}:${String(minutes).padStart(2, '0')}:${String(seconds).padStart(2, '0')}`;
+        }
+        
+        setInterval(updateCountdown, 1000);
+        
+        // Smooth scroll for arrow
+        document.querySelector('.scroll-indicator').addEventListener('click', () => {
+            window.scrollTo({
+                top: window.innerHeight,
+                behavior: 'smooth'
+            });
+        });
+    </script>
+
+</body>
+</html>
